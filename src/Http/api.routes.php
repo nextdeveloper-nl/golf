@@ -7,10 +7,10 @@ Route::prefix('golf')->group(
                 Route::get('/', 'TeeTimes\TeeTimesController@index');
                 Route::get('/actions', 'TeeTimes\TeeTimesController@getActions');
 
-                Route::get('{golf_tee_times}/tags ', 'TeeTimes\TeeTimesController@tags');
-                Route::post('{golf_tee_times}/tags ', 'TeeTimes\TeeTimesController@saveTags');
-                Route::get('{golf_tee_times}/addresses ', 'TeeTimes\TeeTimesController@addresses');
-                Route::post('{golf_tee_times}/addresses ', 'TeeTimes\TeeTimesController@saveAddresses');
+                Route::get('{golf_tee_times}/tags', 'TeeTimes\TeeTimesController@tags');
+                Route::post('{golf_tee_times}/tags', 'TeeTimes\TeeTimesController@saveTags');
+                Route::get('{golf_tee_times}/addresses', 'TeeTimes\TeeTimesController@addresses');
+                Route::post('{golf_tee_times}/addresses', 'TeeTimes\TeeTimesController@saveAddresses');
 
                 Route::get('/{golf_tee_times}/{subObjects}', 'TeeTimes\TeeTimesController@relatedObjects');
                 Route::get('/{golf_tee_times}', 'TeeTimes\TeeTimesController@show');
@@ -28,10 +28,10 @@ Route::prefix('golf')->group(
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{golf_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{golf_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{golf_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{golf_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{golf_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{golf_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{golf_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{golf_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{golf_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{golf_reservations}', 'Reservations\ReservationsController@show');
@@ -49,10 +49,10 @@ Route::prefix('golf')->group(
                 Route::get('/', 'Courses\CoursesController@index');
                 Route::get('/actions', 'Courses\CoursesController@getActions');
 
-                Route::get('{golf_courses}/tags ', 'Courses\CoursesController@tags');
-                Route::post('{golf_courses}/tags ', 'Courses\CoursesController@saveTags');
-                Route::get('{golf_courses}/addresses ', 'Courses\CoursesController@addresses');
-                Route::post('{golf_courses}/addresses ', 'Courses\CoursesController@saveAddresses');
+                Route::get('{golf_courses}/tags', 'Courses\CoursesController@tags');
+                Route::post('{golf_courses}/tags', 'Courses\CoursesController@saveTags');
+                Route::get('{golf_courses}/addresses', 'Courses\CoursesController@addresses');
+                Route::post('{golf_courses}/addresses', 'Courses\CoursesController@saveAddresses');
 
                 Route::get('/{golf_courses}/{subObjects}', 'Courses\CoursesController@relatedObjects');
                 Route::get('/{golf_courses}', 'Courses\CoursesController@show');
@@ -70,10 +70,10 @@ Route::prefix('golf')->group(
                 Route::get('/', 'Clubs\ClubsController@index');
                 Route::get('/actions', 'Clubs\ClubsController@getActions');
 
-                Route::get('{golf_clubs}/tags ', 'Clubs\ClubsController@tags');
-                Route::post('{golf_clubs}/tags ', 'Clubs\ClubsController@saveTags');
-                Route::get('{golf_clubs}/addresses ', 'Clubs\ClubsController@addresses');
-                Route::post('{golf_clubs}/addresses ', 'Clubs\ClubsController@saveAddresses');
+                Route::get('{golf_clubs}/tags', 'Clubs\ClubsController@tags');
+                Route::post('{golf_clubs}/tags', 'Clubs\ClubsController@saveTags');
+                Route::get('{golf_clubs}/addresses', 'Clubs\ClubsController@addresses');
+                Route::post('{golf_clubs}/addresses', 'Clubs\ClubsController@saveAddresses');
 
                 Route::get('/{golf_clubs}/{subObjects}', 'Clubs\ClubsController@relatedObjects');
                 Route::get('/{golf_clubs}', 'Clubs\ClubsController@show');
